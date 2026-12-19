@@ -44,6 +44,14 @@ A collection of custom watchfaces for Amazfit devices. Each design is stored as 
 | [Overview – Gold](src/Bip%20Max%20-%20Overview%20-%20Gold) | V2 | A warm metallic layout with gold-toned accents that gives the time, health, activity, and status information a premium appearance. | <img src="https://raw.githubusercontent.com/BlythMeister/Amazfit-Watchfaces/master/src/Bip%20Max%20-%20Overview%20-%20Gold/Preview.gif" width="180" alt="Overview Gold animated preview"> | Official - Search `1125416` on Zepp watch face store<br/><br/>Sideload - [amazfitwatchfaces.com](https://amazfitwatchfaces.com/bip/view/45547) |
 
 
+### GTR Series
+
+#### GTR 3 Pro
+
+| Design | Current Version | Description | Previews | Installation |
+| --- | --- | --- | --- | --- |
+| [Rivage · Crique Azur](src/GTR%203%20Pro%20-%20Rivage%20-%20Crique%20Azur) | 1.0.2 | A blue and terracotta digital face by Norulab with month/day and an always-on display. | <img src="src/GTR%203%20Pro%20-%20Rivage%20-%20Crique%20Azur/Preview.gif" width="180" alt="Rivage in active and always-on modes"> | [Free GTR 3 Pro build and installation guide](https://norulab.com/en/watch-faces/#rivage-amazfit-gtr3pro) |
+
 ### Active Series
 
 #### Active 2

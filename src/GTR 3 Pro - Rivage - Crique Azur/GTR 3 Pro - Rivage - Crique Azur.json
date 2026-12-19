@@ -1,0 +1,140 @@
+{
+  "WatchFace_Info": {
+    "DeviceName": "GTR 3 Pro",
+    "WatchFaceId": 1139534,
+    "Preview": "Preview",
+    "WatchFaceName": "Rivage - Crique Azur",
+    "WatchFaceVersion": 3
+  },
+  "ScreenNormal": {
+    "Background": {
+      "visible": true,
+      "BackgroundImage": {
+        "position": 0,
+        "visible": true,
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 480,
+        "src": "bg_active",
+        "alpha": 255
+      }
+    },
+    "Elements": [
+      {
+        "elementName": "DigitalTime_v2",
+        "visible": true,
+        "Group_Hour": {
+          "position": 1,
+          "Number": {
+            "position": 1,
+            "visible": true,
+            "align": "LEFT",
+            "imageX": 98,
+            "imageY": 198,
+            "space": 0,
+            "zero": true,
+            "img_First": "clock_0",
+            "alpha": 255,
+            "unit": "clock_colon"
+          }
+        },
+        "Group_Minute": {
+          "position": 2,
+          "Number": {
+            "position": 1,
+            "visible": true,
+            "align": "LEFT",
+            "imageX": 258,
+            "imageY": 198,
+            "space": 0,
+            "zero": true,
+            "img_First": "clock_0",
+            "alpha": 255
+          }
+        }
+      },
+      {
+        "elementName": "DateMonth",
+        "visible": true,
+        "Number": {
+          "position": 1,
+          "visible": true,
+          "align": "LEFT",
+          "imageX": 193,
+          "imageY": 292,
+          "space": 0,
+          "zero": true,
+          "img_First": "date_0",
+          "alpha": 255,
+          "unit": "date_dash"
+        }
+      },
+      {
+        "elementName": "DateDay",
+        "visible": true,
+        "Number": {
+          "position": 1,
+          "visible": true,
+          "align": "LEFT",
+          "imageX": 247,
+          "imageY": 292,
+          "space": 0,
+          "zero": true,
+          "img_First": "date_0",
+          "alpha": 255
+        }
+      }
+    ]
+  },
+  "ScreenAOD": {
+    "Background": {
+      "visible": true,
+      "BackgroundImage": {
+        "position": 0,
+        "visible": true,
+        "x": 0,
+        "y": 0,
+        "w": 480,
+        "h": 480,
+        "src": "bg_aod",
+        "alpha": 255
+      }
+    },
+    "Elements": [
+      {
+        "elementName": "DigitalTime_v2",
+        "visible": true,
+        "Group_Hour": {
+          "position": 1,
+          "Number": {
+            "position": 1,
+            "visible": true,
+            "align": "LEFT",
+            "imageX": 148,
+            "imageY": 212,
+            "space": 0,
+            "zero": true,
+            "img_First": "dim_0",
+            "alpha": 255,
+            "unit": "dim_colon"
+          }
+        },
+        "Group_Minute": {
+          "position": 2,
+          "Number": {
+            "position": 1,
+            "visible": true,
+            "align": "LEFT",
+            "imageX": 250,
+            "imageY": 212,
+            "space": 0,
+            "zero": true,
+            "img_First": "dim_0",
+            "alpha": 255
+          }
+        }
+      }
+    ]
+  }
+}
